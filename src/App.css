@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Barlow";
+    background: #252836;
+}
+
+#root {
+    min-height: 100vh;
+
+}
+
+.app {
+    display: grid;
+    width: 100%;
+    margin: 0 auto;
+    grid-template-columns: 105px minmax(600px, 1fr) 410px;
+}
+
+
+
+@media (max-width: 1200px) {
+    .app {
+        grid-template-columns: 80px 1fr 320px;
+    }
+}
+
+.MainContent{
+    padding: 24px 38px 0 10px;
+}
+
+nav ul li a{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Barlow';
+    font-style: normal;
+    color: white;
+}

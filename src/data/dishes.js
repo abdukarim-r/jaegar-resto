@@ -1,0 +1,88 @@
+const dishes = [
+        {
+            id: 1,
+            name: "Spicy seasoned seafood noodles",
+            price: 2.29,
+            bowls: 20,
+            image: "images/1.png",
+        },
+        {
+            id: 2,
+            name: "Salted Pasta with mushroom sauce",
+            price: 2.69,
+            bowls: 11,
+            image: "images/2.png",
+        },
+        {
+            id: 3,
+            name: "Beef dumpling in hot and sour soup",
+            price: 2.99,
+            bowls: 16,
+            image: "images/3.png",
+        },
+        {
+            id: 4,
+            name: "Healthy noodle with spinach leaf",
+            price: 3.29,
+            bowls: 22,
+            image: "images/5.png",
+        },
+        {
+            id: 5,
+            name: "Hot spicy fried rice with omelet",
+            price: 3.49,
+            bowls: 13,
+            image: "images/5.png",
+        },
+        {
+            id: 6,
+            name: "Spicy instant noodle with special omelette",
+            price: 3.59,
+            bowls: 17,
+            image: "images/3-4.png",
+        },
+        {
+            id: 7,
+            name: "Grilled salmon with lemon sauce",
+            price: 4.19,
+            bowls: 9,
+            image: "images/1.png",
+        },
+        {
+            id: 8,
+            name: "Creamy chicken alfredo pasta",
+            price: 3.79,
+            bowls: 15,
+            image: "images/2.png",
+        },
+        {
+            id: 9,
+            name: "Japanese ramen with egg",
+            price: 4.59,
+            bowls: 18,
+            image: "images/3.png",
+        },
+        {
+            id: 10,
+            name: "Vegetable fried rice",
+            price: 2.99,
+            bowls: 24,
+            image: "images/5.png",
+        },
+        {
+            id: 11,
+            name: "Chicken curry with rice",
+            price: 4.29,
+            bowls: 12,
+            image: "images/3-4.png",
+        },
+        {
+            id: 12,
+            name: "Classic beef burger",
+            price: 5.49,
+            bowls: 8,
+            image: "images/1.png",
+        },
+    ];
+
+export default dishes;    
